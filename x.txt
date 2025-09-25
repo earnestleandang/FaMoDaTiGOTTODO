@@ -1,0 +1,16 @@
+Maroon: #800000
+OrangeRed: #ff4500
+DarkOrange: #ff8c00
+
+LemonChiffon:  #fffacd
+Olive: #808000
+SeaGreen: #2e8b57
+
+LightGreen: #90ee90
+Aquamarine:  #7fffd4
+Torquoise:  #40e0d0
+
+Blue:  #0000ff
+BlueViolet:  #8a2be2
+Violet: #ee82ee
+
